@@ -43,7 +43,8 @@ export const Weather = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-300 to-indigo-400 p-6 text-white">
+    <div className="min-h-screen bg-gradient-to-br bg-[url('./assets/gradient.svg')]  bg-cover bg-center h-64 w-full from-blue-300 to-indigo-400 p-6 text-white">
+      
       <div className='flx flex justify-center text-5xl my-4 text-black font-bold'>Weather App</div>
       <form onSubmit={getApi} className="flex flex-col items-center gap-4">
         <div className="flex w-full max-w-md">

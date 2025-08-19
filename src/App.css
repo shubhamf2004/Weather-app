@@ -1,1 +1,10 @@
 @import "tailwindcss";
+
+
+theme {
+--orchard-a0: oklab(42.1% 0.165 -0.101);
+--orchard-a10: oklab(55.3% 0.218 -0.04);
+--orchard-a20: oklab(67.8% 0.138 0.002);
+--orchard-a30: oklab(84.7% 0.085 0.014);
+--orchard-a40: oklab(93.1% 0.007 -0.026);
+}
